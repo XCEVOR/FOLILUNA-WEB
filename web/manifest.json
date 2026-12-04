@@ -1,0 +1,11 @@
+{
+  "name": "FOLILUNA",
+  "short_name": "FOLILUNA",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#3D5A80",
+  "description": "FOLILUNA 논문 PDF 목록과 검색",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}
