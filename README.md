@@ -13,4 +13,5 @@ FOLILUNA 웹앱 (Flutter 웹). 논문 PDF 목록과 검색을 Google Drive(drive
 - 사전 데이터(`data/`)는 별도 버전, 태그 `data-vX.Y.Z` (현재 계획 단계, 아직 없음)
 
 ## 버전 이력
-- 0.1.0 (2026-12-05): 최소 Flutter 웹 골격, Pages 배포 설정. 로그인과 목록은 아직 없음.
+- 0.1.0 (2026-12-05): 최소 Flutter 웹 골격, Pages 배포 설정.
+- 0.2.0 (2026-12-05): Google 로그인(GIS 토큰, drive.file)과 Drive PDF 목록·검색 추가. 확장과 같은 OAuth 클라이언트 사용.
